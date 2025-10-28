@@ -1,0 +1,16 @@
+C:\Users\Super\Documents\Fall 2025 Classes\C#\Projects\MAW.PetClinic\MAW.PetClinic.UI\bin\Debug\net8.0-windows\MAW.PetClinic.UI.exe
+C:\Users\Super\Documents\Fall 2025 Classes\C#\Projects\MAW.PetClinic\MAW.PetClinic.UI\bin\Debug\net8.0-windows\MAW.PetClinic.UI.deps.json
+C:\Users\Super\Documents\Fall 2025 Classes\C#\Projects\MAW.PetClinic\MAW.PetClinic.UI\bin\Debug\net8.0-windows\MAW.PetClinic.UI.runtimeconfig.json
+C:\Users\Super\Documents\Fall 2025 Classes\C#\Projects\MAW.PetClinic\MAW.PetClinic.UI\bin\Debug\net8.0-windows\MAW.PetClinic.UI.dll
+C:\Users\Super\Documents\Fall 2025 Classes\C#\Projects\MAW.PetClinic\MAW.PetClinic.UI\bin\Debug\net8.0-windows\MAW.PetClinic.UI.pdb
+C:\Users\Super\Documents\Fall 2025 Classes\C#\Projects\MAW.PetClinic\MAW.PetClinic.UI\obj\Debug\net8.0-windows\MAW.PetClinic.UI.frmPetClinic.resources
+C:\Users\Super\Documents\Fall 2025 Classes\C#\Projects\MAW.PetClinic\MAW.PetClinic.UI\obj\Debug\net8.0-windows\MAW.PetClinic.UI.csproj.GenerateResource.cache
+C:\Users\Super\Documents\Fall 2025 Classes\C#\Projects\MAW.PetClinic\MAW.PetClinic.UI\obj\Debug\net8.0-windows\MAW.PetClinic.UI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Super\Documents\Fall 2025 Classes\C#\Projects\MAW.PetClinic\MAW.PetClinic.UI\obj\Debug\net8.0-windows\MAW.PetClinic.UI.AssemblyInfoInputs.cache
+C:\Users\Super\Documents\Fall 2025 Classes\C#\Projects\MAW.PetClinic\MAW.PetClinic.UI\obj\Debug\net8.0-windows\MAW.PetClinic.UI.AssemblyInfo.cs
+C:\Users\Super\Documents\Fall 2025 Classes\C#\Projects\MAW.PetClinic\MAW.PetClinic.UI\obj\Debug\net8.0-windows\MAW.PetClinic.UI.csproj.CoreCompileInputs.cache
+C:\Users\Super\Documents\Fall 2025 Classes\C#\Projects\MAW.PetClinic\MAW.PetClinic.UI\obj\Debug\net8.0-windows\MAW.PetClinic.UI.dll
+C:\Users\Super\Documents\Fall 2025 Classes\C#\Projects\MAW.PetClinic\MAW.PetClinic.UI\obj\Debug\net8.0-windows\refint\MAW.PetClinic.UI.dll
+C:\Users\Super\Documents\Fall 2025 Classes\C#\Projects\MAW.PetClinic\MAW.PetClinic.UI\obj\Debug\net8.0-windows\MAW.PetClinic.UI.pdb
+C:\Users\Super\Documents\Fall 2025 Classes\C#\Projects\MAW.PetClinic\MAW.PetClinic.UI\obj\Debug\net8.0-windows\MAW.PetClinic.UI.genruntimeconfig.cache
+C:\Users\Super\Documents\Fall 2025 Classes\C#\Projects\MAW.PetClinic\MAW.PetClinic.UI\obj\Debug\net8.0-windows\ref\MAW.PetClinic.UI.dll
